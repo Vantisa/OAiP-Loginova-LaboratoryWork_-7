@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DrawFigureLibrary/DrawFigureLibrary.csproj" />
+  <Project Path="Laba7/Laba7.shproj" />
+  <Project Path="WpfApp1/WpfApp1.csproj" Id="6172399b-583a-44fc-ae6e-925b9f345f48" />
+</Solution>
